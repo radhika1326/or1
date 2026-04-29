@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332577617019",
+    "project_id": "soilparinaam-26988",
+    "storage_bucket": "soilparinaam-26988.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332577617019:android:62a221f457b6bece2f9ede",
+        "android_client_info": {
+          "package_name": "com.example.soilparinaam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtfmaJ972pN_dUR4Ck3zCisPtOvd5uZiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
